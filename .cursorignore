@@ -1,0 +1,7 @@
+# Keep agent context focused on source + rules; skip deps and noise.
+node_modules/
+npm-debug.log*
+coverage/
+.git/
+*.log
+.DS_Store

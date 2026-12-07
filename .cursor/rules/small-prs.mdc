@@ -1,0 +1,11 @@
+---
+description: Prefer small, reviewable pull requests
+alwaysApply: true
+---
+
+# Prefer small PRs
+
+- Keep changes scoped to one delivery-shaped outcome (one behavior + its tests).
+- Prefer multi-file edits that stay reviewable in a single sitting over drive-by refactors.
+- Do not expand scope into unrelated cleanup, dependency bumps, or formatting-only churn unless asked.
+- When proposing work, bias toward the smallest diff that proves the behavior change.

@@ -1,0 +1,12 @@
+---
+description: HIPAA-aware logging hygiene (demo posture, not a compliance product)
+alwaysApply: true
+---
+
+# HIPAA-aware logging hygiene
+
+- This repo is a **sample**, not a compliance control. Still model good habits:
+  - Do not log member IDs, names, DOB, SSN, claim payloads, auth headers, or tokens.
+  - Prefer coarse metadata (status, error code, id length) over identifiers.
+- Never invent PHI for fixtures — use clearly fictional `CLM-*` / `MBR-DEMO-*` values.
+- Do not claim this service is HIPAA-certified or production-ready for regulated data.

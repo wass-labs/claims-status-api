@@ -1,0 +1,10 @@
+---
+description: Agent output should leave a human-reviewable diff
+alwaysApply: true
+---
+
+# Reviewable agent diffs
+
+- Optimize for a PR a staff engineer would accept: clear intent, matching tests, no secret leakage.
+- Narrate risky areas (auth, validation, data access) rather than silently rewriting them.
+- Prefer editing existing modules over creating parallel abstractions.

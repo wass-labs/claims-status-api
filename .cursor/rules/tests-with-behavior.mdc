@@ -1,0 +1,10 @@
+---
+description: Add or adjust tests with behavior changes
+alwaysApply: true
+---
+
+# Tests travel with behavior changes
+
+- Any change to API handlers, validation, or status mapping must update or add tests in the same change.
+- Prefer characterization of public behavior (status codes, error codes, response shape) over implementation trivia.
+- Do not delete failing tests to "make green" — fix the product code or explicitly document a staged demo toggle.

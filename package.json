@@ -1,0 +1,28 @@
+{
+  "name": "claims-status-api",
+  "version": "1.0.0",
+  "description": "Sample payer-style claims status API for FE Challenge live demos (fictional; not affiliated with any payer)",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/**/*.test.js",
+    "test:scenario-a": "DEMO_INTENTIONAL_FAIL=1 node --test test/**/*.test.js",
+    "test:clean": "SKIP_INTENTIONAL_FAIL=1 node --test test/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "demo",
+    "cursor",
+    "sample-api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}

@@ -1,0 +1,10 @@
+---
+description: Document public API changes in the PR and README
+alwaysApply: true
+---
+
+# Document public API changes
+
+- When request/response shapes, status codes, or error codes change, update README (API section) in the same PR.
+- Name new error `code` values explicitly so callers and reviewers can grep them.
+- Call out breaking vs additive changes in the PR description.
